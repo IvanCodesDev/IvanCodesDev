@@ -21,11 +21,11 @@ I build software, AI systems, and AI products — turning ideas into things peop
 Always learning. Always building.
 
 <p>
-  <img src="./assets/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Total Stars&nbsp;<b><!--STAT:stars-->278<!--/STAT:stars--></b>
+  <img src="./assets/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Total Stars&nbsp;<b><!--STAT:stars-->279<!--/STAT:stars--></b>
   &nbsp;&nbsp;&nbsp;
   <img src="./assets/followers.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Followers&nbsp;<b><!--STAT:followers-->28<!--/STAT:followers--></b>
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/repo.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Repos&nbsp;<b><!--STAT:repos-->13<!--/STAT:repos--></b>
+  <img src="./assets/repo.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Repos&nbsp;<b><!--STAT:repos-->14<!--/STAT:repos--></b>
 </p>
 
 ---
