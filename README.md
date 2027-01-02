@@ -21,9 +21,9 @@ I build software, AI systems, and AI products — turning ideas into things peop
 <p>
   <img src="./assets/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Total Stars&nbsp;<b><!--STAT:stars-->271<!--/STAT:stars--></b>
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/followers.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Followers&nbsp;<b><!--STAT:followers-->28<!--/STAT:followers--></b>
+  <img src="./assets/followers.png" width="16" height="16" align="absmiddle" alt="" />&nbsp;Followers&nbsp;<b><!--STAT:followers-->28<!--/STAT:followers--></b>
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/repo.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Repos&nbsp;<b><!--STAT:repos-->13<!--/STAT:repos--></b>
+  <img src="./assets/repo.png" width="16" height="16" align="absmiddle" alt="" />&nbsp;Repos&nbsp;<b><!--STAT:repos-->13<!--/STAT:repos--></b>
 </p>
 
 ---
@@ -209,8 +209,6 @@ Find me elsewhere:
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CSDN-IvanCodes-FC5531?style=for-the-badge&logo=csdn&logoColor=white" alt="CSDN" />
-  <img src="https://img.shields.io/badge/Juejin-IvanCodes-1E80FF?style=for-the-badge&logo=juejin&logoColor=white" alt="Juejin" />
   <a href="https://x.com/Ivanwongspacex"><img src="https://img.shields.io/badge/X-@Ivanwongspacex-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
