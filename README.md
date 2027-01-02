@@ -18,8 +18,6 @@ I build software, AI systems, and AI products — turning ideas into things peop
 - ✍️ Sharing my experiments, insights, and technical knowledge through writing and open source
 - 🤝 Open to collaborating on AI, software engineering, and open-source projects
 
-Always learning. Always building.
-
 <p>
   <img src="./assets/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Total Stars&nbsp;<b><!--STAT:stars-->270<!--/STAT:stars--></b>
   &nbsp;&nbsp;&nbsp;
@@ -44,16 +42,25 @@ Always learning. Always building.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IvanCodesDev/ForgeX">ForgeX</a></h3>
-      <p>Physics-driven 3D printing simulator for slicing, thermal control, telemetry, and failure analytics.</p>
+      <h3><a href="https://github.com/IvanCodesDev/OpenMathModel">OpenMathModel</a></h3>
+      <p>AI agent for mathematical modeling — problem parsing, analysis, experiments, validation, and paper generation.</p>
       <p>
-        <img src="./assets/star.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:ForgeX:stars-->17<!--/STAT:ForgeX:stars-->
+        <img src="./assets/star.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:OpenMathModel:stars-->9<!--/STAT:OpenMathModel:stars-->
         &nbsp;&nbsp;&nbsp;
-        <img src="./assets/fork.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:ForgeX:forks-->1<!--/STAT:ForgeX:forks-->
+        <img src="./assets/fork.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:OpenMathModel:forks-->2<!--/STAT:OpenMathModel:forks-->
       </p>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/IvanCodesDev/Linkgo">LinkGo</a></h3>
+      <p>Write once in Markdown and publish to multiple platforms from the web editor or browser extension.</p>
+      <p>
+        <img src="./assets/star.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:Linkgo:stars-->1<!--/STAT:Linkgo:stars-->
+        &nbsp;&nbsp;&nbsp;
+        <img src="./assets/fork.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:Linkgo:forks-->0<!--/STAT:Linkgo:forks-->
+      </p>
+    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/IvanCodesDev/OmniSpeed">OmniSpeed</a></h3>
       <p>Global video speed controller — browser extension + desktop app that speeds up any player, up to 16×.</p>
@@ -61,15 +68,6 @@ Always learning. Always building.
         <img src="./assets/star.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:OmniSpeed:stars-->50<!--/STAT:OmniSpeed:stars-->
         &nbsp;&nbsp;&nbsp;
         <img src="./assets/fork.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:OmniSpeed:forks-->1<!--/STAT:OmniSpeed:forks-->
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/IvanCodesDev/OpenMathModel">OpenMathModel</a></h3>
-      <p>AI agent for mathematical modeling — problem parsing, analysis, experiments, validation, and paper generation.</p>
-      <p>
-        <img src="./assets/star.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:OpenMathModel:stars-->9<!--/STAT:OpenMathModel:stars-->
-        &nbsp;&nbsp;&nbsp;
-        <img src="./assets/fork.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:OpenMathModel:forks-->2<!--/STAT:OpenMathModel:forks-->
       </p>
     </td>
   </tr>
@@ -84,12 +82,12 @@ Always learning. Always building.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/IvanCodesDev/CiteBase">CiteBase</a></h3>
-      <p>Compile-first knowledge base for AI agents and teams — verifiable citations, drift detection, and Git-based governance.</p>
+      <h3><a href="https://github.com/IvanCodesDev/ForgeX">ForgeX</a></h3>
+      <p>Physics-driven 3D printing simulator for slicing, thermal control, telemetry, and failure analytics.</p>
       <p>
-        <img src="./assets/star.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:CiteBase:stars-->1<!--/STAT:CiteBase:stars-->
+        <img src="./assets/star.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:ForgeX:stars-->17<!--/STAT:ForgeX:stars-->
         &nbsp;&nbsp;&nbsp;
-        <img src="./assets/fork.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:CiteBase:forks-->0<!--/STAT:CiteBase:forks-->
+        <img src="./assets/fork.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:ForgeX:forks-->1<!--/STAT:ForgeX:forks-->
       </p>
     </td>
   </tr>
@@ -103,11 +101,12 @@ Always learning. Always building.
 
 | Project | Description | Stars | Forks |
 |:--------|:------------|------:|------:|
-| [ForgeX](https://github.com/IvanCodesDev/ForgeX) | Physics-driven 3D printing simulator | 17 | 1 |
-| [OmniSpeed](https://github.com/IvanCodesDev/OmniSpeed) | Global video speed controller (browser + desktop) | 6 | 1 |
-| [Nivik](https://github.com/IvanCodesDev/Nivik) | Turn ideas into editable diagrams | 1 | 0 |
-| [OpenMathModel](https://github.com/IvanCodesDev/OpenMathModel) | AI agent for mathematical modeling & paper generation | 3 | 2 |
-| [CiteBase](https://github.com/IvanCodesDev/CiteBase) | Compile-first knowledge base with verifiable citations | 1 | 0 |
+| [ForgeX](https://github.com/IvanCodesDev/ForgeX) | Physics-driven 3D printing simulator | <!--STAT:ForgeX:stars-->17<!--/STAT:ForgeX:stars--> | <!--STAT:ForgeX:forks-->1<!--/STAT:ForgeX:forks--> |
+| [OmniSpeed](https://github.com/IvanCodesDev/OmniSpeed) | Global video speed controller (browser + desktop) | <!--STAT:OmniSpeed:stars-->50<!--/STAT:OmniSpeed:stars--> | <!--STAT:OmniSpeed:forks-->1<!--/STAT:OmniSpeed:forks--> |
+| [Nivik](https://github.com/IvanCodesDev/Nivik) | Turn ideas into editable diagrams | <!--STAT:Nivik:stars-->1<!--/STAT:Nivik:stars--> | <!--STAT:Nivik:forks-->0<!--/STAT:Nivik:forks--> |
+| [OpenMathModel](https://github.com/IvanCodesDev/OpenMathModel) | AI agent for mathematical modeling & paper generation | <!--STAT:OpenMathModel:stars-->9<!--/STAT:OpenMathModel:stars--> | <!--STAT:OpenMathModel:forks-->2<!--/STAT:OpenMathModel:forks--> |
+| [CiteBase](https://github.com/IvanCodesDev/CiteBase) | Compile-first knowledge base with verifiable citations | <!--STAT:CiteBase:stars-->1<!--/STAT:CiteBase:stars--> | <!--STAT:CiteBase:forks-->0<!--/STAT:CiteBase:forks--> |
+| [LinkGo](https://github.com/IvanCodesDev/Linkgo) | Publish Markdown articles to multiple platforms | <!--STAT:Linkgo:stars-->1<!--/STAT:Linkgo:stars--> | <!--STAT:Linkgo:forks-->0<!--/STAT:Linkgo:forks--> |
 
 > More projects coming soon.
 
@@ -115,7 +114,9 @@ Always learning. Always building.
 
 | Project | Description | Stars | Forks |
 |:--------|:------------|------:|------:|
-| [software-certificate-skill](https://github.com/IvanCodesDev/software-certificate-skill) | Auto-generate software copyright registration materials | 143 | 9 |
+| [software-certificate-skill](https://github.com/IvanCodesDev/software-certificate-skill) | Auto-generate software copyright registration materials | <!--STAT:software-certificate-skill:stars-->189<!--/STAT:software-certificate-skill:stars--> | <!--STAT:software-certificate-skill:forks-->15<!--/STAT:software-certificate-skill:forks--> |
+| [render-ppt-skill](https://github.com/IvanCodesDev/render-ppt-skill) | Turn AI-generated slide images into editable PowerPoint decks | <!--STAT:render-ppt-skill:stars-->0<!--/STAT:render-ppt-skill:stars--> | <!--STAT:render-ppt-skill:forks-->0<!--/STAT:render-ppt-skill:forks--> |
+| [project-plan-skill](https://github.com/IvanCodesDev/project-plan-skill) | Generate project plans from source code and architecture | <!--STAT:project-plan-skill:stars-->0<!--/STAT:project-plan-skill:stars--> | <!--STAT:project-plan-skill:forks-->0<!--/STAT:project-plan-skill:forks--> |
 
 > More agent skills coming soon.
 
@@ -123,7 +124,7 @@ Always learning. Always building.
 
 | Project | Description | Stars | Forks |
 |:--------|:------------|------:|------:|
-| [Agent-Handbook](https://github.com/IvanCodesDev/Agent-Handbook) | Handbook for building and working with AI agents | 1 | 0 |
+| [Agent-Handbook](https://github.com/IvanCodesDev/Agent-Handbook) | Handbook for building and working with AI agents | <!--STAT:Agent-Handbook:stars-->1<!--/STAT:Agent-Handbook:stars--> | <!--STAT:Agent-Handbook:forks-->0<!--/STAT:Agent-Handbook:forks--> |
 
 > More tutorials coming soon.
 
@@ -208,8 +209,8 @@ Find me elsewhere:
 </p>
 
 <p align="center">
-  <a href="https://blog.csdn.net/2401_83830408"><img src="https://img.shields.io/badge/CSDN-IvanCodes-FC5531?style=for-the-badge&logo=csdn&logoColor=white" alt="CSDN" /></a>
-  <a href="https://juejin.cn/user/2376493931447594"><img src="https://img.shields.io/badge/Juejin-IvanCodes-1E80FF?style=for-the-badge&logo=juejin&logoColor=white" alt="Juejin" /></a>
+  <img src="https://img.shields.io/badge/CSDN-IvanCodes-FC5531?style=for-the-badge&logo=csdn&logoColor=white" alt="CSDN" />
+  <img src="https://img.shields.io/badge/Juejin-IvanCodes-1E80FF?style=for-the-badge&logo=juejin&logoColor=white" alt="Juejin" />
   <a href="https://x.com/Ivanwongspacex"><img src="https://img.shields.io/badge/X-@Ivanwongspacex-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 

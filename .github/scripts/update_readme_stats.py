@@ -18,15 +18,6 @@ GRAPHQL = f"{API}/graphql"
 UTC_OFFSET = 8
 TZ = timezone(timedelta(hours=UTC_OFFSET))
 
-FEATURED = [
-    "software-certificate-skill",
-    "ForgeX",
-    "OmniSpeed",
-    "OpenMathModel",
-    "Nivik",
-    "CiteBase",
-]
-
 
 def gh_headers() -> dict[str, str]:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
@@ -209,8 +200,8 @@ def list_repos() -> list[dict]:
 
 def set_stat(text: str, key: str, value: int) -> str:
     pattern = rf"(<!--STAT:{re.escape(key)}-->)\d+(<!--/STAT:{re.escape(key)}-->)"
-    updated, n = re.subn(pattern, rf"\g<1>{value}\2", text, count=1)
-    if n != 1:
+    updated, n = re.subn(pattern, rf"\g<1>{value}\2", text)
+    if not n:
         raise SystemExit(f"failed to update stat marker: {key}")
     return updated
 
@@ -224,28 +215,26 @@ def main() -> None:
     repos = list_repos()
     total_stars = sum(int(r.get("stargazers_count") or 0) for r in repos if not r.get("fork"))
 
-    featured_stats: dict[str, tuple[int, int]] = {}
-    for name in FEATURED:
-        data = gh_get(f"{API}/repos/{USERNAME}/{name}")
-        assert isinstance(data, dict)
-        featured_stats[name] = (
-            int(data.get("stargazers_count") or 0),
-            int(data.get("forks_count") or 0),
-        )
-
     text = README.read_text(encoding="utf-8")
     text = set_stat(text, "stars", total_stars)
     text = set_stat(text, "followers", followers)
     text = set_stat(text, "repos", public_repos)
-    for name, (stars, forks) in featured_stats.items():
-        text = set_stat(text, f"{name}:stars", stars)
-        text = set_stat(text, f"{name}:forks", forks)
+
+    # Cards and category tables share markers and the same repository snapshot.
+    by_name = {repo["name"].lower(): repo for repo in repos}
+    projects = set(re.findall(r"<!--STAT:([\w.-]+):(?:stars|forks)-->", text))
+    for name in sorted(projects):
+        repo = by_name.get(name.lower())
+        if repo is None:
+            raise SystemExit(f"Missing public repository: {name}")
+        text = set_stat(text, f"{name}:stars", repo["stargazers_count"])
+        text = set_stat(text, f"{name}:forks", repo["forks_count"])
 
     README.write_text(text, encoding="utf-8", newline="\n")
     hours = commit_hours()
     render_productive_time(hours)
     print(
-        f"updated: stars={total_stars} followers={followers} repos={public_repos} featured={featured_stats} hours={hours}"
+        f"updated: stars={total_stars} followers={followers} repos={public_repos} projects={len(projects)} hours={hours}"
     )
 
 
