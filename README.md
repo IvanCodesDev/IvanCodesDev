@@ -19,7 +19,7 @@ I build software, AI systems, and AI products — turning ideas into things peop
 - 🤝 Open to collaborating on AI, software engineering, and open-source projects
 
 <p>
-  <img src="./assets/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Total Stars&nbsp;<b><!--STAT:stars-->271<!--/STAT:stars--></b>
+  <img src="./assets/star.svg" width="16" height="16" align="absmiddle" alt="" />&nbsp;Total Stars&nbsp;<b><!--STAT:stars-->275<!--/STAT:stars--></b>
   &nbsp;&nbsp;&nbsp;
   <img src="./assets/followers.png" width="16" height="16" align="absmiddle" alt="" />&nbsp;Followers&nbsp;<b><!--STAT:followers-->28<!--/STAT:followers--></b>
   &nbsp;&nbsp;&nbsp;
@@ -45,7 +45,7 @@ I build software, AI systems, and AI products — turning ideas into things peop
       <h3><a href="https://github.com/IvanCodesDev/OpenMathModel">OpenMathModel</a></h3>
       <p>AI agent for mathematical modeling — problem parsing, analysis, experiments, validation, and paper generation.</p>
       <p>
-        <img src="./assets/star.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:OpenMathModel:stars-->10<!--/STAT:OpenMathModel:stars-->
+        <img src="./assets/star.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:OpenMathModel:stars-->14<!--/STAT:OpenMathModel:stars-->
         &nbsp;&nbsp;&nbsp;
         <img src="./assets/fork.svg" width="14" height="14" align="absmiddle" alt="" />&nbsp;<!--STAT:OpenMathModel:forks-->2<!--/STAT:OpenMathModel:forks-->
       </p>
@@ -104,7 +104,7 @@ I build software, AI systems, and AI products — turning ideas into things peop
 | [ForgeX](https://github.com/IvanCodesDev/ForgeX) | Physics-driven 3D printing simulator | <!--STAT:ForgeX:stars-->17<!--/STAT:ForgeX:stars--> | <!--STAT:ForgeX:forks-->1<!--/STAT:ForgeX:forks--> |
 | [OmniSpeed](https://github.com/IvanCodesDev/OmniSpeed) | Global video speed controller (browser + desktop) | <!--STAT:OmniSpeed:stars-->50<!--/STAT:OmniSpeed:stars--> | <!--STAT:OmniSpeed:forks-->1<!--/STAT:OmniSpeed:forks--> |
 | [Nivik](https://github.com/IvanCodesDev/Nivik) | Turn ideas into editable diagrams | <!--STAT:Nivik:stars-->1<!--/STAT:Nivik:stars--> | <!--STAT:Nivik:forks-->0<!--/STAT:Nivik:forks--> |
-| [OpenMathModel](https://github.com/IvanCodesDev/OpenMathModel) | AI agent for mathematical modeling & paper generation | <!--STAT:OpenMathModel:stars-->10<!--/STAT:OpenMathModel:stars--> | <!--STAT:OpenMathModel:forks-->2<!--/STAT:OpenMathModel:forks--> |
+| [OpenMathModel](https://github.com/IvanCodesDev/OpenMathModel) | AI agent for mathematical modeling & paper generation | <!--STAT:OpenMathModel:stars-->14<!--/STAT:OpenMathModel:stars--> | <!--STAT:OpenMathModel:forks-->2<!--/STAT:OpenMathModel:forks--> |
 | [CiteBase](https://github.com/IvanCodesDev/CiteBase) | Compile-first knowledge base with verifiable citations | <!--STAT:CiteBase:stars-->1<!--/STAT:CiteBase:stars--> | <!--STAT:CiteBase:forks-->0<!--/STAT:CiteBase:forks--> |
 | [LinkGo](https://github.com/IvanCodesDev/Linkgo) | Publish Markdown articles to multiple platforms | <!--STAT:Linkgo:stars-->1<!--/STAT:Linkgo:stars--> | <!--STAT:Linkgo:forks-->0<!--/STAT:Linkgo:forks--> |
 
